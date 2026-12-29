@@ -4,7 +4,7 @@ Welcome to the Airline Reservation System! This is a fully modular C++ project d
 
 ![Demo of a route search](docs/demo.gif)
 
-[Watch the full demo video](docs/demo.mp4) (94 seconds, with captions)
+[Watch the full demo video](https://cdn.jsdelivr.net/gh/ahmsaeed0967/Airline-Reservation-System-CPP-Data_Structures@main/docs/demo.mp4) (94 seconds, with captions)
 
 ## 🛠️ System Architecture & Modularity
 To ensure clean code and professional standards, the project is divided into dedicated modules:
