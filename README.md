@@ -2,10 +2,14 @@
 
 Welcome to the Airline Reservation System! This is a fully modular C++ project designed for our **Data Structures** course at FAST NUCES Islamabad. It models real-world flight networks using dynamic graphs and constraints.
 
+![Demo of a route search](docs/demo.gif)
+
+[Watch the full demo video](docs/demo.mp4) (94 seconds, with captions)
+
 ## 🛠️ System Architecture & Modularity
 To ensure clean code and professional standards, the project is divided into dedicated modules:
 - **/auth**: Handles user authentication, login roles, and robust input validation.
-- **/core**: The main engine. Parses system files (`Flights.txt`, `HotelCharges.txt`), generates route sub-graphs, and runs core sorting routines.
+- **/core**: The main engine. Parses system files (`Flights.txt`, `HotelCharges_perday.txt`), generates route sub-graphs, and runs core sorting routines.
 - **/models**: Defines data structures like `Node` (representing Cities) and `Edge` (representing Flight routes).
 - **/utils**: Helper functions for string processing, calculations, and date/time formatting.
 
@@ -21,3 +25,8 @@ To ensure clean code and professional standards, the project is divided into ded
 3. Compile using any standard C++ compiler:
    ```bash
    g++ main.cpp core/*.cpp utils/*.cpp -o AirlineSystem
+   ```
+4. Run it from the project folder, so it can find the data files:
+   ```bash
+   ./AirlineSystem
+   ```
